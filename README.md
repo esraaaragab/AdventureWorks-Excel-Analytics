@@ -4,6 +4,8 @@ An end-to-end Data Analysis and Business Intelligence system built using **Advan
 
 **Data:** Microsoft's AdventureWorks sample database (public sample data, not a real company's records).
 
+The same dataset is included in the [AdventureWorks-PowerBI-Analytics](https://github.com/esraaaragab/AdventureWorks-PowerBI-Analytics) repository.
+
 ---
 
 ## 📌 Executive Dashboards
